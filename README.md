@@ -5,6 +5,10 @@
 
 Official Model Context Protocol (MCP) server for [Convolut Context Bank](https://convolut.app), enabling seamless integration with Claude Desktop and other MCP clients.
 
+<a href="https://glama.ai/mcp/servers/@expdal3/convolut-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@expdal3/convolut-mcp/badge" alt="Convolut Server MCP server" />
+</a>
+
 ## Features
 
 🚀 **11 Powerful Tools** for context management and AI-powered operations:
